@@ -1,2 +1,1 @@
-![shittty](http://www.girliemac.com/assets/images/articles/2015/12/pi-pir-camera_bb.png)![](file:///D:/BAkal%C3%A1%C5%99ka/pi-pir-camera_bb.png)Welcome to the Raspberry_Pi-Phototrap wiki!
-![Fritzing Circuit](https://www.google.cz/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwi7zMb0orrRAhVHOxQKHXhWAYQQjRwIBw&url=http%3A%2F%2Fwww.girliemac.com%2Fblog%2F2015%2F12%2F25%2Fkittycam-raspberrypi-camera-cat-face-recog-nodejs%2F&psig=AFQjCNHn9ieT-NS_AXwQCmHjI5ROorDAKg&ust=1484230309283004)
+![shittty](http://www.girliemac.com/assets/images/articles/2015/12/pi-pir-camera_bb.png)![]
